@@ -16,11 +16,15 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files
+# Environment files
 .env*
 !.env.example
 
-# backend
+# Backend environment files
+server/.env*
+!server/.env.example
+
+# Backend dependencies
 server/node_modules
 
 # vercel
